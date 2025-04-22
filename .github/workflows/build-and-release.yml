@@ -26,3 +26,25 @@ jobs:
         with:
           name: PDF
           path: cv.pdf
+
+      - name: Set release tag
+        id: tag
+        run: echo "TAG=cv-latest" >> $GITHUB_OUTPUT
+
+      - name: Setup GitHub CLI
+        uses: cli/cli-action@v2
+
+      - name: Delete existing release and tag
+        run: |
+          gh release delete ${{ steps.tag.outputs.TAG }} --cleanup-tag -y || true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      
+      - name: Create Release
+        run: |
+          gh release create ${{ steps.tag.outputs.TAG }} ./cv.pdf \
+            --title "CV Latest Build" \
+            --notes "Автоматически собранное CV из LaTeX. Дата сборки: $(date)" \
+            --latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
