@@ -31,9 +31,6 @@ jobs:
         id: tag
         run: echo "TAG=cv-latest" >> $GITHUB_OUTPUT
 
-      - name: Setup GitHub CLI
-        uses: cli/cli-action@v2
-
       - name: Delete existing release and tag
         run: |
           gh release delete ${{ steps.tag.outputs.TAG }} --cleanup-tag -y || true
