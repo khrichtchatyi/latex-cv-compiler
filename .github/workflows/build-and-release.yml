@@ -6,6 +6,8 @@ on:
       - main
     paths:
       - '**.tex'
+      - '**.cls'
+      - 'photo.jpeg'
   workflow_dispatch:
 
 permissions:

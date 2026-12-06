@@ -2,8 +2,8 @@
 
 A streamlined, automated system for creating professional CVs/resumes using LaTeX with automated PDF generation via GitHub Actions.
 
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/maxkhrichtchatyi/latex-cv-compiler/main.yml?label=CV%20Build)
-[![Latest Release](https://img.shields.io/github/v/release/maxkhrichtchatyi/latex-cv-compiler?include_prereleases&label=Latest%20PDF)](https://github.com/maxkhrichtchatyi/latex-cv-compiler/releases/tag/cv-latest)
+[![CV Build](https://img.shields.io/github/actions/workflow/status/khrichtchatyi/latex-cv-compiler/build-and-release.yml?label=CV%20Build)](https://github.com/khrichtchatyi/latex-cv-compiler/actions/workflows/build-and-release.yml)
+[![Latest Release](https://img.shields.io/github/v/release/khrichtchatyi/latex-cv-compiler?include_prereleases&label=Latest%20PDF)](https://github.com/khrichtchatyi/latex-cv-compiler/releases/tag/cv-latest)
 
 ## 📋 Overview
 
@@ -28,7 +28,7 @@ For local development:
 
 1. **Fork or clone this repository**
    ```bash
-   git clone https://github.com/maxkhrichtchatyi/latex-cv-compiler.git
+   git clone https://github.com/khrichtchatyi/latex-cv-compiler.git
    cd latex-cv-compiler
    ```
 
@@ -50,7 +50,7 @@ For local development:
 
 5. **Download your compiled PDF**
    - After pushing changes, GitHub Actions will automatically compile your CV
-   - Get the latest PDF from the [Releases page](https://github.com/maxkhrichtchatyi/latex-cv-compiler/releases/tag/cv-latest)
+   - Get the latest PDF from the [Releases page](https://github.com/khrichtchatyi/latex-cv-compiler/releases/tag/cv-latest)
 
 ## 📄 File Structure
 
@@ -60,6 +60,7 @@ latex-cv-compiler/
 ├── style.cls            # LaTeX class file for styling
 ├── photo.jpeg           # Your profile photo (if used)
 ├── .github/workflows/   # GitHub Actions workflow configuration
+├── LICENSE              # MIT License
 └── README.md            # Project documentation
 ```
 

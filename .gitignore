@@ -1,0 +1,13 @@
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# Compiled PDFs (built and released by CI)
+*.pdf
+
+# Local-only font assets
+*.ttf
