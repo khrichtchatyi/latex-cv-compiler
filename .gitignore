@@ -9,5 +9,8 @@
 # Compiled PDFs (built and released by CI)
 *.pdf
 
+# MBA diploma (intentionally tracked)
+!AMBA.pdf
+
 # Local-only font assets
 *.ttf
